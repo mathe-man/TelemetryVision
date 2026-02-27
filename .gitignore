@@ -1,0 +1,11 @@
+# IDEs' files
+.vs/
+.idea/
+.vscode/
+.ccls-cache/
+
+# Build output
+out/
+
+# Local CMake configuration
+CMakePresets.json
